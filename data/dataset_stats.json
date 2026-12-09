@@ -1,0 +1,59 @@
+{
+  "train": {
+    "clips": 11079,
+    "hours": 12.0,
+    "gender": {
+      "unknown": 9342,
+      "female_feminine": 949,
+      "male_masculine": 788
+    },
+    "age": {
+      "unknown": 9330,
+      "twenties": 983,
+      "thirties": 766
+    },
+    "accent": {
+      "unknown": 11079
+    },
+    "n_chars": 36
+  },
+  "dev": {
+    "clips": 975,
+    "hours": 1.0,
+    "gender": {
+      "female_feminine": 757,
+      "unknown": 143,
+      "male_masculine": 75
+    },
+    "age": {
+      "thirties": 385,
+      "unknown": 143,
+      "teens": 156,
+      "twenties": 291
+    },
+    "accent": {
+      "unknown": 975
+    },
+    "n_chars": 34
+  },
+  "test": {
+    "clips": 1851,
+    "hours": 2.0,
+    "gender": {
+      "unknown": 765,
+      "female_feminine": 310,
+      "male_masculine": 776
+    },
+    "age": {
+      "unknown": 764,
+      "twenties": 590,
+      "fourties": 20,
+      "thirties": 333,
+      "teens": 144
+    },
+    "accent": {
+      "unknown": 1851
+    },
+    "n_chars": 35
+  }
+}
