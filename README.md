@@ -124,7 +124,7 @@ Open `Paper2_Whisper_Distillation_Phase2_Submit.ipynb` in Google Colab or Kaggle
 | What | Where |
 |---|---|
 | Student checkpoint and ONNX folder | [Google Drive](https://drive.google.com/drive/folders/1-K1CJuHhG8xU7_Ani_JS9U9ifSduISAP?usp=drive_link) |
-| Companion repository (ArTST, Paper 3) | [artst-arabic-asr](https://github.com/EzzKhaled/artst-arabic-asr) |
+|Companion repository (distilled Whisper, Paper 2) | [Whisper-Student](https://github.com/EzzKhaled/Whisper-Student) |
 
 ## References
 
